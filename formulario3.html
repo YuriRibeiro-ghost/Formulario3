@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Cliente</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            background-color: #b2ebf2;
+            padding: 10px;
+            color: #000;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        label {
+            display: inline-block;
+            margin: 5px 0;
+        }
+        input, select, textarea {
+            margin: 5px 5px 5px 0;
+            padding: 5px;
+        }
+        textarea {
+            width: 100%;
+            height: 80px;
+        }
+        .botoes {
+            text-align: center;
+        }
+        .botoes input {
+            margin: 5px;
+            padding: 8px 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Cadastro de Cliente</h1>
+    <p>Preencha os campos abaixo para registrar seu interesse nos serviços da nossa empresa.</p>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Informações Pessoais</strong></legend>
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+            
+            <label for="senha">Crie uma Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+            
+            <label for="nascimento">Data de Nascimento:</label>
+            <input type="date" id="nascimento" name="nascimento">
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Contato e Localização</strong></legend>
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+            
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade">
+            
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado">
+                <option value="">Selecione</option>
+                <option value="SP">SP</option>
+                <option value="RJ">RJ</option>
+                <option value="MG">MG</option>
+                <option value="RS">RS</option>
+                <option value="BA">BA</option>
+                <option value="PE">PE</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Preferências de Serviço</strong></legend>
+            <p>Deseja receber novidades por e-mail?</p>
+            <input type="radio" id="sim" name="novidades" value="sim">
+            <label for="sim">Sim</label>
+            <input type="radio" id="nao" name="novidades" value="nao">
+            <label for="nao">Não</label>
+
+            <p>Selecione os serviços de interesse:</p>
+            <input type="checkbox" id="web" name="interesse" value="web">
+            <label for="web">Desenvolvimento Web</label>
+
+            <input type="checkbox" id="design" name="interesse" value="design">
+            <label for="design">Design Digital</label>
+
+            <input type="checkbox" id="redes" name="interesse" value="redes">
+            <label for="redes">Redes de Computadores</label>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Comentários</strong></legend>
+            <label for="mensagem">Deixe uma mensagem (opcional):</label><br>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite suas observações..."></textarea>
+        </fieldset>
+
+        <fieldset class="botoes">
+            <input type="submit" value="Enviar Cadastro">
+            <input type="reset" value="Limpar Formulário">
+        </fieldset>
+    </form>
+</body>
+</html>
